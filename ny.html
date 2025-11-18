@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Min Sida</title>
+
+    <link rel="stylesheet" href="GambleStyle.css"> 
+
+</head>
+
+<body> 
+
+    <h1>LETS GO GAMBLING!!</h1>
+    <h2>Click the button below to start gambling!</h2>
+    <p id="GambleButton" onclick="startGamble()"> Start gambling!! </p>
+
+
+    <p id="Money">You have: $<span id="MoneyValue">100</span></p>
+    <label for="BetInput">Your bet is: $</label>
+    <input type="number" id="BetInput" min="1" value="10" style="width: 60px;">
+    <span id="BetError" style="color: red; display: none;"> (Too high!)</span>
+    <p id="GambleButton" onclick="startGamble()" style="cursor:pointer;">Start gambling!!</p>
+
+    
+    <script src="GambleScript.js"></script>
+    <script src="MoneyScript.js"></script>
+
+
+    <div class="texture" id="texture1"></div>
+    <div class="texture" id="texture2"></div>
+    <div class="texture" id="texture3"></div>
+    
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+#GambleButton {
+    cursor: pointer;
+}
+
+.texture {
+    width: 256px;
+    height: 256px;
+    background-image: url('GambleSheet.png'); /* Replace with your actual image */
+    background-size: 768px 768px; /* 3x256 */
+    display: none; /* Hidden until gambling starts */
+}
